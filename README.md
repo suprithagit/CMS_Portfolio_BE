@@ -176,7 +176,7 @@ This script checks required tables and prints setup guidance.
 - 🧠 Designed to support multiple frontend clients  
 - 📦 Easily extendable with new resources  
 - ☁️ Production-ready with environment-based configs  
-- 🚫 User Registration is disabled: This backend does not support public user registration. Admin users must be created manually in Supabase, and only login functionality is available within the application.
+- 🚫 No public registration: User accounts are provisioned directly in Supabase. The application supports login-only access for pre-created admin users.
 
 ---
 
